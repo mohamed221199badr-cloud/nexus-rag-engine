@@ -37,3 +37,16 @@ class Chunk:
     chunk_index: int
     document_id: str
     metadata: dict = field(default_factory=dict)
+
+
+@dataclass(frozen=True)
+class RetrievedChunk:
+    """A chunk returned by search, with its similarity score.
+
+    The score is cosine similarity: 1.0 = closest match.
+    The chunk inside still carries document_id, chunk_index
+    and metadata — that is what a citation is built from.
+    """
+
+    chunk: Chunk
+    score: float
