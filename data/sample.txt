@@ -1,0 +1,7 @@
+Nexus RAG Engine is a small engine for learning.
+It splits a document into chunks.
+Each chunk keeps its source, so answers can cite it.
+Overlap repeats an idea across chunks, so a cut on a boundary does not lose it.
+هذا نص عربي للاختبار.
+التقطيع يقسم المستند إلى قطع صغيرة قابلة للبحث.
+كل قطعة تحمل مصدرها، حتى نعرف من أين جاءت الإجابة.
